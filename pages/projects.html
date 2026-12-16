@@ -11,8 +11,9 @@
         <table>
             <tr>
                 <td><a href="../index.html">home</a></td>
-                <td><a href="writings.html">writings</a></td>
+                <td><a href="writings.html">writing</a></td>
                 <td><a href="projects.html">projects</a></td>
+                <td><a href="scenic-art.html">scenic art</a></td>
             </tr>
         </table>
     </div>
@@ -25,15 +26,11 @@
                 <table class="section-table">
                     <tr>
                         <td>
-                            <h1>projects</h1>
-                            <p class="tagline">Research prototypes, papers-in-progress, and longer-term investigations across AI systems, product thinking, and decision making.</p>
+                            <h1>research projects</h1>
+                            <p class="tagline">Selected research and technical projects related to AI systems and autonomous agents.</p>
                         </td>
                     </tr>
                 </table>
-
-                <div class="marquee">
-                    <div class="marquee-content">Ongoing experiments, completed work, and future research directions with clear paths to papers, code, and demos.</div>
-                </div>
 
                 <table class="section-table" id="ongoing">
                     <tr>
@@ -222,10 +219,6 @@
                 console.error('Failed to load projects.json', error);
             });
 
-        const marqueeContent = document.querySelector('.marquee-content');
-        if (marqueeContent) {
-            marqueeContent.innerHTML = marqueeContent.innerHTML + ' ' + marqueeContent.innerHTML;
-        }
     </script>
 </body>
 </html>

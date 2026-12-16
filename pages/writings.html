@@ -11,8 +11,9 @@
         <table>
             <tr>
                 <td><a href="../index.html">home</a></td>
-                <td><a href="writings.html">writings</a></td>
+                <td><a href="writings.html">writing</a></td>
                 <td><a href="projects.html">projects</a></td>
+                <td><a href="scenic-art.html">scenic art</a></td>
             </tr>
         </table>
     </div>
@@ -25,15 +26,11 @@
                 <table class="section-table">
                     <tr>
                         <td>
-                            <h1>writings</h1>
-                            <p class="tagline">Blog posts, articles, and papers on AI systems, product thinking, and technical execution.</p>
+                            <h1>writing samples</h1>
+                            <p class="tagline">Selected essays and papers, with available full texts in PDF format.</p>
                         </td>
                     </tr>
                 </table>
-
-                <div class="marquee">
-                    <div class="marquee-content">Selected writing on autonomous systems, machine learning infrastructure, and practical product strategy.</div>
-                </div>
 
                 <table class="section-table" id="featured">
                     <tr>
@@ -94,10 +91,12 @@
                 const links = document.createElement('p');
                 links.className = 'link-list';
 
-                const fullTextLink = document.createElement('a');
-                fullTextLink.href = `#${writing.slug}`;
-                fullTextLink.textContent = 'Full text';
-                links.appendChild(fullTextLink);
+                if (writing.full_text?.length) {
+                    const fullTextLink = document.createElement('a');
+                    fullTextLink.href = `#${writing.slug}`;
+                    fullTextLink.textContent = 'Read online';
+                    links.appendChild(fullTextLink);
+                }
 
                 if (writing.pdf_url) {
                     const pdfLink = document.createElement('a');
@@ -106,6 +105,12 @@
                     links.appendChild(pdfLink);
                 }
 
+                if (writing.availability) {
+                    const availability = document.createElement('span');
+                    availability.className = 'status-note';
+                    availability.textContent = writing.availability;
+                    links.appendChild(availability);
+                }
                 card.appendChild(links);
                 grid.appendChild(card);
             });
@@ -115,6 +120,7 @@
             const fullTextList = document.getElementById('full-text-list');
 
             writings.forEach((writing) => {
+                if (!writing.full_text || writing.full_text.length === 0) return;
                 const section = document.createElement('div');
                 section.className = 'full-text';
                 section.id = writing.slug;
@@ -138,11 +144,6 @@
                     pdfLink.href = writing.pdf_url;
                     pdfLink.textContent = 'Open PDF';
                     links.appendChild(pdfLink);
-                } else {
-                    const note = document.createElement('span');
-                    note.className = 'status-note';
-                    note.textContent = 'PDF slot reserved in writings-pdfs/';
-                    links.appendChild(note);
                 }
 
                 section.appendChild(links);
@@ -155,15 +156,14 @@
             .then((data) => {
                 renderFeatured(data.writings);
                 renderFullText(data.writings);
+                if (!data.writings.some((writing) => writing.full_text?.length)) {
+                    document.getElementById('full-text').hidden = true;
+                }
             })
             .catch((error) => {
                 console.error('Failed to load writings.json', error);
             });
 
-        const marqueeContent = document.querySelector('.marquee-content');
-        if (marqueeContent) {
-            marqueeContent.innerHTML = marqueeContent.innerHTML + ' ' + marqueeContent.innerHTML;
-        }
     </script>
 </body>
 </html>

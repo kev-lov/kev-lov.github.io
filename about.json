@@ -1,122 +1,46 @@
 {
   "profile": {
     "name": "Kevin Loving",
-    "title": "AI Systems Engineer | Multi-Agent Systems Researcher",
+    "title": "AI systems researcher and engineer",
     "location": "Seattle, WA",
-    "tagline": "Researching how autonomous AI agents can safely reason, act, and interact with human systems."
+    "tagline": "Research interests in autonomous agents, multi-agent systems, and human-AI interaction."
   },
-
   "about": {
-    "title": "about me",
+    "title": "About",
     "paragraphs": [
-      "I build and study intelligent systems that allow autonomous agents to reason, interact with tools, and operate within complex environments. My technical work focuses on large language models, multi-agent systems, and the infrastructure required to run large-scale agent experiments.",
-      
-      "Alongside building these systems, I am interested in the broader social and philosophical questions surrounding AI. My writing and research explore how AI technologies reshape human decision making, institutions, and access to knowledge, including topics such as AI in education, accessibility, and the role of AI-enabled technologies in supporting community autonomy and sovereignty.",
-      
-      "My background spans machine learning engineering, enterprise-scale systems, and startup product development. I previously worked on large-scale HR technology systems at Amazon and have founded and built multiple technical projects and startups. More details on my technical experience and projects can be found in my resume, GitHub, and project pages."
+      "I build and study intelligent systems that reason, use tools, and operate in complex environments. My technical interests include large language models, multi-agent systems, planning, and the infrastructure needed to run and evaluate agent experiments.",
+      "I am also interested in how AI systems affect human decision making, institutions, and access to knowledge. My writing considers questions in AI ethics, education, accessibility, and community autonomy.",
+      "My background includes machine learning engineering, enterprise software, and startup product development. I previously worked on large-scale HR technology systems at Amazon. I am preparing applications to PhD programs and developing a portfolio of research and writing samples."
     ]
   },
-
-  "current_work": {
-    "title": "current work",
-    "items": [
-      {
-        "name": "Guildmaster AI",
-        "description": "Building a distributed multi-agent platform where autonomous AI agents interact with environments, tools, and data pipelines to support research into agent planning, reasoning, and autonomous decision making."
-      },
-      {
-        "name": "AI Systems Infrastructure",
-        "description": "Designing containerized ML infrastructure for scalable agent orchestration, model inference, and experiment logging using Docker, Kubernetes, and Python services."
-      }
-    ]
-  },
-
   "interests": {
-    "title": "research interests",
+    "title": "Research interests",
     "groups": [
-      {
-        "label": "Agent Systems",
-        "items": [
-          "Multi-Agent Systems",
-          "Autonomous AI Agents",
-          "World Modeling and Planning",
-          "AI Safety and Agent Reliability"
-        ]
-      },
-      {
-        "label": "Embodied and Simulated AI",
-        "items": [
-          "AI in Video Games and Simulated Environments",
-          "Embodied AI and Robotics"
-        ]
-      },
-      {
-        "label": "Infrastructure and Applied AI",
-        "items": [
-          "Scalable ML Infrastructure",
-          "AI for Accessibility and Assistive Technologies"
-        ]
-      },
-      {
-        "label": "Social and Ethical Questions",
-        "items": [
-          "ADHD and Neurodiversity in the Workplace",
-          "Philosophy of Ethical AI"
-        ]
-      }
+      { "label": "Agent systems", "items": ["Multi-agent systems", "Autonomous agents", "Planning and world models", "Agent reliability and evaluation"] },
+      { "label": "Interactive environments", "items": ["Agents in simulated environments", "Embodied AI and robotics", "Human-AI interaction"] },
+      { "label": "Society and AI", "items": ["AI ethics and governance", "AI in education", "Accessibility and assistive technology"] }
     ]
   },
-
-  "opportunities": {
-    "title": "collaborating",
-    "items": [
-      "If you're interested in collaborating, reach out when you want someone who can help turn rough ideas into working systems, think rigorously about hard problems, and contribute across both technical implementation and written communication. I'm especially interested in collaborations around software projects, research-inspired work, and interdisciplinary ideas that benefit from both engineering depth and curiosity."
-    ]
-  },
-
   "links": {
-    "title": "links",
+    "title": "Links",
     "items": [
-      {
-        "label": "Resume / CV",
-        "url": "Kevin_Loving_Resume.pdf"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/nonnamous"
-      },
-      {
-        "label": "LinkedIn",
-        "url": "https://linkedin.com/in/kevin-loving"
-      },
-      {
-        "label": "BlueSky",
-        "url": "https://bsky.app/profile/nonnamous.bsky.social"
-      }
+      { "label": "CV (PDF)", "url": "Kevin_Loving_Resume.pdf" },
+      { "label": "GitHub", "url": "https://github.com/nonnamous" },
+      { "label": "LinkedIn", "url": "https://linkedin.com/in/kevin-loving" },
+      { "label": "Bluesky", "url": "https://bsky.app/profile/nonnamous.bsky.social" }
     ]
   },
-
   "pages": {
-    "title": "pages",
+    "title": "Pages",
     "items": [
-      {
-        "label": "Projects",
-        "url": "pages/projects.html"
-      },
-      {
-        "label": "Writing",
-        "url": "pages/writings.html"
-      }
+      { "label": "Writing samples", "url": "pages/writings.html" },
+      { "label": "Research projects", "url": "pages/projects.html" },
+      { "label": "Scenic art & fabrication", "url": "pages/scenic-art.html" }
     ]
   },
-
   "contact": {
-    "title": "contact",
+    "title": "Contact",
     "email": "kmloving@live.com",
-    "message": "If you're interested in collaborating on AI systems research, autonomous agents, or experimental ML infrastructure, feel free to reach out."
-  },
-
-  "footer": {
-    "counter": "👁️ Visitors: 0001337"
+    "message": "For research, writing, or portfolio inquiries, email me."
   }
 }

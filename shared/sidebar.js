@@ -1,174 +1,78 @@
 function resolveSiteBasePath() {
-    const sidebarMount = document.getElementById('site-sidebar');
-    return sidebarMount?.dataset.basePath || '.';
+    return document.getElementById('site-sidebar')?.dataset.basePath || '.';
 }
 
 function resolveAssetUrl(path) {
-    if (/^(https?:\/\/|mailto:|#)/.test(path)) {
-        return path;
-    }
-
-    const basePath = resolveSiteBasePath().replace(/\/$/, '');
-    return `${basePath}/${path}`.replace(/\/\.\//g, '/');
-}
-
-function getButtonLogoMeta(item) {
-    const key = `${item.label} ${item.url}`.toLowerCase();
-
-    if (key.includes('mailto:') || key.includes('@')) {
-        return {
-            badge: 'MAIL',
-            wordmark: 'E-MAIL',
-            sublabel: 'direct line'
-        };
-    }
-
-    if (key.includes('resume')) {
-        return {
-            badge: 'CV',
-            wordmark: 'DOSSIER',
-            sublabel: 'scan file'
-        };
-    }
-
-    if (key.includes('github')) {
-        return {
-            badge: 'GH',
-            wordmark: 'CODEBASE',
-            sublabel: 'repo arcade'
-        };
-    }
-
-    if (key.includes('linkedin')) {
-        return {
-            badge: 'IN',
-            wordmark: 'NETWORK',
-            sublabel: 'career modem'
-        };
-    }
-
-    if (key.includes('bluesky') || key.includes('bsky')) {
-        return {
-            badge: 'SKY',
-            wordmark: 'BLUE SKY',
-            sublabel: 'signal feed'
-        };
-    }
-
-    if (key.includes('project')) {
-        return {
-            badge: 'PRJ',
-            wordmark: 'PROJECTS',
-            sublabel: 'build log'
-        };
-    }
-
-    if (key.includes('writing')) {
-        return {
-            badge: 'TXT',
-            wordmark: 'WRITINGS',
-            sublabel: 'text archive'
-        };
-    }
-
-    return {
-        badge: item.label.slice(0, 3).toUpperCase(),
-        wordmark: item.label.toUpperCase(),
-        sublabel: 'launch'
-    };
-}
-
-function createSidebarButton(item) {
-    const anchor = document.createElement('a');
-    anchor.className = 'button sidebar-button';
-    anchor.href = resolveAssetUrl(item.url);
-
-    const logo = getButtonLogoMeta(item);
-    anchor.innerHTML = `
-        <span class="sidebar-button-logo" aria-hidden="true">
-            <span class="sidebar-button-badge">${logo.badge}</span>
-            <span class="sidebar-button-branding">
-                <span class="sidebar-button-wordmark">${logo.wordmark}</span>
-                <span class="sidebar-button-sublabel">${logo.sublabel}</span>
-            </span>
-        </span>
-        <span class="sidebar-button-accessible">${item.label}</span>
-    `;
-    anchor.setAttribute('aria-label', item.label);
-
-    if (/^https?:\/\//.test(item.url)) {
-        anchor.target = '_blank';
-        anchor.rel = 'noreferrer';
-    }
-
-    return anchor;
+    if (/^(https?:\/\/|mailto:|#)/.test(path)) return path;
+    return `${resolveSiteBasePath().replace(/\/$/, '')}/${path}`.replace(/\/\.\//g, '/');
 }
 
 function createSidebarSection(title, content) {
     const section = document.createElement('section');
     section.className = 'sidebar-panel';
-
     const heading = document.createElement('h2');
     heading.className = 'sidebar-title';
     heading.textContent = title;
-    section.appendChild(heading);
-
-    section.appendChild(content);
+    section.append(heading, content);
     return section;
 }
 
-function createButtonGroup(items) {
-    const group = document.createElement('div');
-    group.className = 'sidebar-button-list';
-    items.forEach((item) => group.appendChild(createSidebarButton(item)));
-    return group;
+function createLinkList(items) {
+    const list = document.createElement('ul');
+    list.className = 'sidebar-links';
+    items.forEach((item) => {
+        const li = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = resolveAssetUrl(item.url);
+        link.textContent = item.label;
+        if (/^https?:\/\//.test(item.url)) {
+            link.target = '_blank';
+            link.rel = 'noreferrer';
+        }
+        li.appendChild(link);
+        list.appendChild(li);
+    });
+    return list;
 }
 
 function renderSidebar(data) {
     const mount = document.getElementById('site-sidebar');
-    if (!mount) {
-        return;
-    }
-
+    if (!mount) return;
     mount.className = 'sidebar-menu';
 
-    const intro = document.createElement('section');
-    intro.className = 'sidebar-panel sidebar-profile';
-    intro.innerHTML = `
-        <p class="sidebar-kicker">CONTACT + LINKS</p>
-        <h2 class="sidebar-name">${data.profile.name}</h2>
-        <p>${data.profile.title}</p>
-        <p>${data.profile.location}</p>
-    `;
-    mount.appendChild(intro);
+    const profile = document.createElement('section');
+    profile.className = 'sidebar-panel sidebar-profile';
+    const kicker = document.createElement('p');
+    kicker.className = 'sidebar-kicker';
+    kicker.textContent = 'Profile';
+    const name = document.createElement('h2');
+    name.className = 'sidebar-name';
+    name.textContent = data.profile.name;
+    const title = document.createElement('p');
+    title.textContent = data.profile.title;
+    const location = document.createElement('p');
+    location.textContent = data.profile.location;
+    profile.append(kicker, name, title, location);
+    mount.appendChild(profile);
 
-    const contactBody = document.createElement('div');
-    const contactMessage = document.createElement('p');
-    contactMessage.textContent = data.contact.message;
-    contactBody.appendChild(contactMessage);
-    contactBody.appendChild(createButtonGroup([
-        { label: data.contact.email, url: `mailto:${data.contact.email}` }
-    ]));
-    mount.appendChild(createSidebarSection(data.contact.title, contactBody));
-
-    mount.appendChild(createSidebarSection(data.links.title, createButtonGroup(data.links.items)));
-    mount.appendChild(createSidebarSection(data.pages.title, createButtonGroup(data.pages.items)));
+    const contact = document.createElement('div');
+    const message = document.createElement('p');
+    message.textContent = data.contact.message;
+    const email = document.createElement('p');
+    const emailLink = document.createElement('a');
+    emailLink.href = `mailto:${data.contact.email}`;
+    emailLink.textContent = data.contact.email;
+    email.appendChild(emailLink);
+    contact.append(message, email);
+    mount.appendChild(createSidebarSection(data.contact.title, contact));
+    mount.appendChild(createSidebarSection(data.links.title, createLinkList(data.links.items)));
+    mount.appendChild(createSidebarSection(data.pages.title, createLinkList(data.pages.items)));
 }
 
 async function loadSidebarData() {
-    const basePath = resolveSiteBasePath().replace(/\/$/, '');
-    const response = await fetch(`${basePath}/about.json`);
-    if (!response.ok) {
-        throw new Error('Failed to load about.json');
-    }
-
+    const response = await fetch(`${resolveSiteBasePath().replace(/\/$/, '')}/about.json`);
+    if (!response.ok) throw new Error('Failed to load about.json');
     return response.json();
 }
 
-loadSidebarData()
-    .then((data) => {
-        renderSidebar(data);
-    })
-    .catch((error) => {
-        console.error('Failed to load sidebar data', error);
-    });
+loadSidebarData().then(renderSidebar).catch((error) => console.error('Failed to load sidebar data', error));

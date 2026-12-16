@@ -3,237 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kevin Loving - Personal Website</title>
+    <meta name="description" content="Kevin Loving's research interests, writing, and creative work.">
+    <title>Kevin Loving</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation Bar -->
     <div class="navbar">
-        <table>
-            <tr>
-                <td><a href="index.html">home</a></td>
-                <td><a href="pages/writings.html">writings</a></td>
-                <td><a href="pages/projects.html">projects</a></td>
-            </tr>
-        </table>
+        <table aria-label="Main navigation"><tr>
+            <td><a href="index.html" aria-current="page">home</a></td>
+            <td><a href="pages/writings.html">writing</a></td>
+            <td><a href="pages/projects.html">projects</a></td>
+            <td><a href="pages/scenic-art.html">scenic art</a></td>
+        </tr></table>
     </div>
-
-    <!-- Main Container -->
     <div class="container">
         <div class="page-shell">
             <aside id="site-sidebar" data-base-path="."></aside>
-
-            <div class="content-column">
-                <!-- Header -->
-                <table class="header-table">
-                    <tr>
-                        <td class="header-left">
-                            <h1>KEVIN LOVING</h1>
-                            <p class="tagline">Welcome to my personal website!</p>
-                            <p id="profile-title"></p>
-                            <p id="profile-location"></p>
-                        </td>
-                        <td class="headshot-cell">
-                            <div class="headshot">
-                                <img src="images/headshot.jpg" alt="Kevin Loving">
-                            </div>
-                        </td>
-                    </tr>
-                </table>
-
-                <!-- Marquee -->
-                <div class="marquee">
-                    <div class="marquee-content">
-                        ★★★ WELCOME TO MY WEBSITE ★★★ BEST VIEWED IN NETSCAPE NAVIGATOR 4.0 OR INTERNET EXPLORER 5.5 ★★★ 
-                        NOW ACCEPTING OPPORTUNITIES ★★★ OPTIMIZED FOR 800x600 RESOLUTION ★★★
-                    </div>
-                </div>
-
-                <!-- About Section -->
-                <table class="section-table" id="about">
-                    <tr>
-                        <td></td>
-                    </tr>
-                </table>
-
-                <div class="flavor-text" aria-hidden="true">signal boost!</div>
-
-                <!-- Current Work Section -->
-                <table class="section-table" id="current-work">
-                    <tr>
-                        <td></td>
-                    </tr>
-                </table>
-
-                <div class="flavor-text" aria-hidden="true">in motion!</div>
-
-                <!-- Interests Section -->
-                <table class="section-table" id="interests">
-                    <tr>
-                        <td></td>
-                    </tr>
-                </table>
-
-                <div class="flavor-text" aria-hidden="true">rabbit holes!</div>
-
-                <!-- Opportunities Section -->
-                <table class="section-table" id="opportunities">
-                    <tr>
-                        <td></td>
-                    </tr>
-                </table>
-
-                <!-- Construction Notice -->
-                <div class="construction">
-                    SITE UNDER CONSTRUCTION - UPDATES COMING SOON
-                </div>
-
-                <!-- Footer -->
-                <table class="footer-table">
-                    <tr>
-                        <td>
-                            <div id="footer-counter"></div>
-                            <p>© 2026 Kevin Loving | Last Updated: February 2026</p>
-                            <p>Best viewed at 800x600 resolution</p>
-                            <p class="footer-small">
-                                Made with HTML and CSS • No Flash Required
-                            </p>
-                        </td>
-                    </tr>
-                </table>
-            </div>
+            <main class="content-column">
+                <table class="header-table"><tr>
+                    <td class="header-left">
+                        <p class="eyebrow">Research · Writing · Making</p>
+                        <h1>Kevin Loving</h1>
+                        <p class="tagline">Research interests in autonomous agents, multi-agent systems, and human-AI interaction.</p>
+                        <p id="profile-location"></p>
+                        <p class="link-list"><a href="Kevin_Loving_Resume.pdf">Curriculum vitae (PDF)</a> <a href="pages/writings.html">Writing samples</a></p>
+                    </td>
+                    <td class="headshot-cell"><div class="headshot"><img src="images/headshot.jpg" alt="Portrait of Kevin Loving"></div></td>
+                </tr></table>
+                <table class="section-table" id="about"><tr><td></td></tr></table>
+                <table class="section-table" id="interests"><tr><td></td></tr></table>
+                <table class="section-table"><tr><td>
+                    <h2>Selected work</h2>
+                    <p>Writing samples and research projects, alongside scenic art and fabrication work.</p>
+                    <ul class="work-links">
+                        <li><a href="pages/writings.html">Writing samples</a> — essays and papers available as PDFs.</li>
+                        <li><a href="pages/projects.html">Research and technical projects</a></li>
+                        <li><a href="pages/scenic-art.html">Scenic art and fabrication portfolio</a></li>
+                    </ul>
+                </td></tr></table>
+                <table class="footer-table"><tr><td><p>© 2026 Kevin Loving</p></td></tr></table>
+            </main>
         </div>
     </div>
-
     <script src="shared/sidebar.js"></script>
     <script>
-        function createList(items) {
-            const list = document.createElement('ul');
-            items.forEach((item) => {
-                const li = document.createElement('li');
-                li.textContent = item;
-                list.appendChild(li);
-            });
-            return list;
-        }
-
-        function appendParagraphs(container, paragraphs) {
-            paragraphs.forEach((text) => {
-                const p = document.createElement('p');
-                p.textContent = text;
-                container.appendChild(p);
-            });
-        }
-
-        function setProfile(profile) {
-            const heading = document.querySelector('.header-left h1');
-            const title = document.getElementById('profile-title');
-            const location = document.getElementById('profile-location');
-            const tagline = document.querySelector('.tagline');
-
-            if (heading && profile.name) heading.textContent = profile.name.toUpperCase();
-            if (title) title.textContent = profile.title || '';
-            if (location) location.textContent = profile.location || '';
-            if (tagline) tagline.textContent = profile.tagline || '';
-        }
-
         function renderAbout(section, data) {
             const cell = section.querySelector('td');
             cell.innerHTML = `<h2>${data.title}</h2>`;
-            appendParagraphs(cell, data.paragraphs);
-        }
-
-        function renderItemList(section, data, key) {
-            const cell = section.querySelector('td');
-            cell.innerHTML = `<h2>${data.title}</h2>`;
-
-            data[key].forEach((item) => {
-                const heading = document.createElement('h3');
-                heading.textContent = item.name;
-                cell.appendChild(heading);
-
-                const description = document.createElement('p');
-                description.textContent = item.description;
-                cell.appendChild(description);
+            data.paragraphs.forEach((text) => {
+                const p = document.createElement('p');
+                p.textContent = text;
+                cell.appendChild(p);
             });
         }
-
-        function renderListSection(section, data, key) {
+        function renderInterests(section, data) {
             const cell = section.querySelector('td');
             cell.innerHTML = `<h2>${data.title}</h2>`;
-            cell.appendChild(createList(data[key]));
-        }
-
-        function renderGroupedInterests(section, data) {
-            const cell = section.querySelector('td');
-            cell.innerHTML = `<h2>${data.title}</h2>`;
-
             const grid = document.createElement('div');
             grid.className = 'interest-groups';
-
             data.groups.forEach((group) => {
-                const card = document.createElement('section');
-                card.className = 'interest-group';
-
+                const block = document.createElement('section');
+                block.className = 'interest-group';
                 const heading = document.createElement('h3');
                 heading.textContent = group.label;
-                card.appendChild(heading);
-
-                card.appendChild(createList(group.items));
-                grid.appendChild(card);
+                block.appendChild(heading);
+                const list = document.createElement('ul');
+                group.items.forEach((item) => {
+                    const li = document.createElement('li');
+                    li.textContent = item;
+                    list.appendChild(li);
+                });
+                block.appendChild(list);
+                grid.appendChild(block);
             });
-
             cell.appendChild(grid);
         }
-
-        function renderFooter(data) {
-            const counter = document.createElement('div');
-            counter.className = 'counter';
-            counter.textContent = data.counter;
-            document.getElementById('footer-counter')?.appendChild(counter);
-        }
-
-        async function loadAboutData() {
-            const candidates = [
-                new URL('./about.json', window.location.href),
-                new URL('about.json', window.location.origin + window.location.pathname),
-                new URL('../about.json', window.location.href)
-            ];
-
-            for (const url of candidates) {
-                try {
-                    const response = await fetch(url);
-                    if (!response.ok) {
-                        continue;
-                    }
-
-                    return await response.json();
-                } catch (error) {
-                    console.warn(`Failed to load about.json from ${url}`, error);
-                }
-            }
-
-            throw new Error('Failed to load about.json');
-        }
-
-        loadAboutData()
-            .then((data) => {
-                setProfile(data.profile);
-                renderAbout(document.getElementById('about'), data.about);
-                renderItemList(document.getElementById('current-work'), data.current_work, 'items');
-                renderGroupedInterests(document.getElementById('interests'), data.interests);
-                renderListSection(document.getElementById('opportunities'), data.opportunities, 'items');
-                renderFooter(data.footer);
-            })
-            .catch((error) => {
-                console.error('Failed to load about.json', error);
-            });
-
-        // Make marquee loop seamlessly
-        const marqueeContent = document.querySelector('.marquee-content');
-        if (marqueeContent) {
-            marqueeContent.innerHTML = marqueeContent.innerHTML + ' ' + marqueeContent.innerHTML;
-        }
+        fetch('./about.json').then((r) => r.json()).then((data) => {
+            document.getElementById('profile-location').textContent = data.profile.location;
+            renderAbout(document.getElementById('about'), data.about);
+            renderInterests(document.getElementById('interests'), data.interests);
+        }).catch((error) => console.error('Failed to load profile content', error));
     </script>
 </body>
 </html>
