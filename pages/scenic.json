@@ -1,11 +1,375 @@
 {
   "scenic": [
     {
-      "slug": "matilda-scenic-art",
-      "company": "Broadway Bound Children's Theatre",
+      "slug": "ah-barge-fabrication",
+      "company": "Analog Heart",
+      "show title": "World Cup Barge",
+      "year": "2026",
+      "contributions": "Carpentry, Rigging, Build",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/AH/barge/1000008942%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/7619850345613661972%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/IMG_9644%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/IMG_9650%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/IMG_9651%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/IMG_9659%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/IMG_9661%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/IMG_9670%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/IMG_9672%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/IMG_9674%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/IMG_9710%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/barge/IMG_9711%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "ah-gorge-fabrication",
+      "company": "Analog Heart",
+      "show title": "AAA Gorge",
+      "year": "2026",
+      "contributions": "Carpentry, Paint, Electrical",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/1000008758%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/1000008759%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/1000008790%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/1000008793%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/1000008794%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/1000008795%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/1000008796%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/5323479234701835620%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/544975719463335940%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/7628640290821794902%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/IMG_9568%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/IMG_9574%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/IMG_9575%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/gorge/IMG_9590%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "ah-ice-fabrication",
+      "company": "AH",
+      "show title": "Gaylord Ice",
+      "year": "2026",
+      "contributions": "Electrical",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/AH/ice/IMG_0052%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/AH/ice/IMG_9974%202%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "bbct-cb-scenic-art",
+      "company": "BBCT",
+      "show title": "Charlie Brown",
+      "contributions": "Carpentry, Paint, Electrical, Build",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/BBCT/cb/IMG_0256%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "bbct-maintenace",
+      "company": "BBCT",
+      "show title": "Theater Maintenance",
+      "year": "2026",
+      "contributions": "Carpentry, Paint, Electrical, Build",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_1883%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9165%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9166%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9170%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9173%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9183%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9192%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9525%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9527%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9528%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9529%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9530%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9531%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/maintenace/IMG_9532%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "bbct-matilda-scenic-art",
+      "company": "BBCT",
       "show title": "Matilda",
       "year": "2023",
-      "contributions": "Paint, Build"
+      "contributions": "Paint, Build",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/BBCT/matilda/IMG_5585%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/matilda/IMG_5586%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/matilda/IMG_5587%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/matilda/IMG_5629%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/matilda/IMG_5630%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/matilda/IMG_5631%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "bbct-uncat-scenic-art",
+      "company": "BBCT",
+      "show title": "Uncategorized scenic work",
+      "year": "unknown",
+      "contributions": "Paint, Build",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/BBCT/uncat/IMG_5329%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/uncat/IMG_5537%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/uncat/IMG_5538%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/BBCT/uncat/IMG_5539%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "intiman-show_name-scenic-art",
+      "company": "Intiman",
+      "show title": "Unidentified production",
+      "year": "2023",
+      "contributions": "Paint",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/Intiman/show_name/IMG_5346%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/Intiman/show_name/IMG_5347%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/Intiman/show_name/IMG_5361%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/Intiman/show_name/IMG_5362%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/Intiman/show_name/IMG_5363%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/Intiman/show_name/IMG_5364%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/Intiman/show_name/IMG_5553%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/Intiman/show_name/IMG_5554%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/Intiman/show_name/IMG_5560%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "pw-hd-scenic-art",
+      "company": "PW",
+      "show title": "HD",
+      "year": "2024",
+      "contributions": "Paint, Carpentry, Build",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/PW/hd/IMG_6245%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "spt-show_name-scenic-art",
+      "company": "SPT",
+      "show title": "Unidentified production",
+      "year": "2023",
+      "contributions": "Paint",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/SPT/show_name/IMG_5058%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/SPT/show_name/IMG_5059%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/SPT/show_name/IMG_5060%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/SPT/show_name/IMG_5062%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/SPT/show_name/IMG_5065%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/SPT/show_name/IMG_5613%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "stc-living-scenic-art",
+      "company": "STC",
+      "show title": "Living",
+      "year": "2024",
+      "contributions": "Paint, Carpentry, Plumbing, Build",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/STC/living/IMG_5303%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "wet-goose-scenic-art",
+      "company": "WET",
+      "show title": "Goose",
+      "year": "2026",
+      "contributions": "Paint, Carpentry, Build",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/WET/goose/446%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/WET/goose/447%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/WET/goose/450%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/WET/goose/IMG_9280%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/WET/goose/IMG_9301%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/WET/goose/IMG_9512%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "wet-pe-scenic-art",
+      "company": "WET",
+      "show title": "PE",
+      "year": "2024",
+      "contributions": "Paint",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/WET/pe/IMG_5597%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/WET/pe/IMG_5603%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/WET/pe/IMG_5608%20Medium.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "wet-show_name-scenic-art",
+      "company": "WET",
+      "show title": "Unidentified production",
+      "year": "unknown",
+      "contributions": "Paint, Build",
+      "images": [
+        {
+          "url": "../images/scenic_portfolio/WET/show_name/IMG_5275%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/WET/show_name/IMG_5276%20Medium.jpeg"
+        },
+        {
+          "url": "../images/scenic_portfolio/WET/show_name/IMG_5314%20Medium.jpeg"
+        }
+      ]
     }
   ]
 }

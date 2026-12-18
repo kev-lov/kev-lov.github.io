@@ -11,7 +11,7 @@
         <table>
             <tr>
                 <td><a href="../index.html">home</a></td>
-                <td><a href="writings.html">writing</a></td>
+                <td><a href="writings.html">writings</a></td>
                 <td><a href="projects.html">projects</a></td>
                 <td><a href="scenic.html">scenic art</a></td>
             </tr>
@@ -52,7 +52,6 @@
             </div>
         </div>
     </div>
-
     <script src="../shared/sidebar.js"></script>
     <script>
         function appendParagraphs(container, paragraphs) {
@@ -81,7 +80,7 @@
 
                 const meta = document.createElement('p');
                 meta.className = 'meta';
-                meta.textContent = writing.meta;
+                meta.textContent = [writing.year, writing.meta].filter(Boolean).join(' · ');
                 card.appendChild(meta);
 
                 const summary = document.createElement('p');
@@ -105,12 +104,6 @@
                     links.appendChild(pdfLink);
                 }
 
-                if (writing.availability) {
-                    const availability = document.createElement('span');
-                    availability.className = 'status-note';
-                    availability.textContent = writing.availability;
-                    links.appendChild(availability);
-                }
                 card.appendChild(links);
                 grid.appendChild(card);
             });

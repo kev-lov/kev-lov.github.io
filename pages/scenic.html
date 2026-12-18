@@ -9,7 +9,7 @@
 </head>
 <body>
     <div class="navbar"><table aria-label="Main navigation"><tr>
-        <td><a href="../index.html">home</a></td><td><a href="writings.html">writing</a></td>
+        <td><a href="../index.html">home</a></td><td><a href="writings.html">writings</a></td>
         <td><a href="projects.html">projects</a></td><td><a href="scenic-art.html" aria-current="page">scenic art</a></td>
     </tr></table></div>
     <div class="container"><div class="page-shell">
@@ -21,13 +21,108 @@
                 <p class="tagline">Selected work in scenic painting, carpentry, and fabrication.</p>
             </td></tr></table>
             <table class="section-table"><tr><td>
-                <h2>Portfolio</h2>
-                <p>This portfolio is being assembled. Project images and descriptions will be added here.</p>
+                <h2>Selected portfolio</h2>
+                <div id="scenic-portfolio" aria-live="polite"><p>Loading portfolio…</p></div>
                 <p>For inquiries, <a href="mailto:kmloving@live.com">contact Kevin</a>.</p>
             </td></tr></table>
             <table class="footer-table"><tr><td><p>© 2026 Kevin Loving</p></td></tr></table>
         </main>
     </div></div>
+    <dialog class="scenic-lightbox" aria-label="Full size portfolio photo">
+        <button class="scenic-lightbox-close" type="button" aria-label="Close photo">×</button>
+        <img alt="">
+        <p></p>
+    </dialog>
     <script src="../shared/sidebar.js"></script>
+    <script>
+        fetch('scenic.json')
+            .then((response) => {
+                if (!response.ok) throw new Error('Portfolio data could not be loaded.');
+                return response.json();
+            })
+            .then(({ scenic }) => {
+                const portfolio = document.getElementById('scenic-portfolio');
+                const lightbox = document.querySelector('.scenic-lightbox');
+                const lightboxImage = lightbox.querySelector('img');
+                const lightboxCaption = lightbox.querySelector('p');
+                lightbox.querySelector('button').addEventListener('click', () => lightbox.close());
+                lightbox.addEventListener('click', (event) => {
+                    if (event.target === lightbox) lightbox.close();
+                });
+                portfolio.replaceChildren();
+
+                scenic
+                    .map((project, index) => ({ project, index }))
+                    .sort((a, b) => {
+                        const yearA = Number(a.project.year);
+                        const yearB = Number(b.project.year);
+                        const hasYearA = Number.isFinite(yearA) && yearA > 0;
+                        const hasYearB = Number.isFinite(yearB) && yearB > 0;
+                        if (hasYearA !== hasYearB) return hasYearA ? -1 : 1;
+                        if (hasYearA && yearA !== yearB) return yearB - yearA;
+                        return a.index - b.index;
+                    })
+                    .forEach(({ project }) => {
+                    const section = document.createElement('section');
+                    section.className = 'scenic-project';
+                    section.id = project.slug;
+
+                    const title = document.createElement('h3');
+                    title.textContent = project['show title'];
+                    section.appendChild(title);
+
+                    if (project.year) {
+                        const year = document.createElement('p');
+                        year.className = 'scenic-year';
+                        year.textContent = project.year;
+                        section.appendChild(year);
+                    }
+
+                    const company = document.createElement('p');
+                    company.className = 'scenic-company';
+                    company.textContent = project.company;
+                    section.appendChild(company);
+
+                    if (project.contributions) {
+                        const contributions = document.createElement('p');
+                        contributions.className = 'scenic-contributions';
+                        contributions.textContent = `Contributions: ${project.contributions}`;
+                        section.appendChild(contributions);
+                    }
+
+                    const gallery = document.createElement('div');
+                    gallery.className = 'scenic-gallery';
+                    project.images.forEach((image) => {
+                        const figure = document.createElement('figure');
+                        const openPhoto = document.createElement('button');
+                        openPhoto.className = 'scenic-photo-button';
+                        openPhoto.type = 'button';
+                        const photo = document.createElement('img');
+                        photo.src = image.url;
+                        photo.alt = image.caption || `${project['show title']} at ${project.company}`;
+                        photo.loading = 'lazy';
+                        openPhoto.setAttribute('aria-label', `View full photo: ${photo.alt}`);
+                        openPhoto.appendChild(photo);
+                        openPhoto.addEventListener('click', () => {
+                            lightboxImage.src = photo.src;
+                            lightboxImage.alt = photo.alt;
+                            lightboxCaption.textContent = image.caption || '';
+                            lightbox.showModal();
+                        });
+                        figure.appendChild(openPhoto);
+
+                        const caption = document.createElement('figcaption');
+                        caption.textContent = image.caption || '';
+                        figure.appendChild(caption);
+                        gallery.appendChild(figure);
+                    });
+                    section.appendChild(gallery);
+                    portfolio.appendChild(section);
+                    });
+            })
+            .catch(() => {
+                document.getElementById('scenic-portfolio').innerHTML = '<p>Portfolio content could not be loaded. Please try again later.</p>';
+            });
+    </script>
 </body>
 </html>

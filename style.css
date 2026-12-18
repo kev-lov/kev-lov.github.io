@@ -215,6 +215,22 @@ li {
     font-style: italic;
 }
 
+.scenic-project { padding: 1.5rem 0; border-bottom: 1px solid #ddd; }
+.scenic-project h3 { margin-bottom: .25rem; }
+.scenic-company { color: #666; margin-top: 0; }
+.scenic-contributions { color: var(--text-muted); }
+.scenic-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
+.scenic-gallery figure { min-width: 0; margin: 0; }
+.scenic-photo-button { display: block; width: 100%; height: 180px; padding: 0; overflow: hidden; border: 0; background: transparent; cursor: zoom-in; }
+.scenic-photo-button:focus-visible, .scenic-lightbox-close:focus-visible { outline: 3px solid var(--page-accent); outline-offset: 3px; }
+.scenic-gallery img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.scenic-gallery figcaption { font-size: .9rem; margin-top: .35rem; }
+.scenic-lightbox { position: fixed; inset: 0; max-width: min(96vw, 1200px); max-height: 96vh; margin: auto; padding: 2.5rem 1rem 1rem; border: 1px solid var(--border-soft); background: #111; color: #fff; }
+.scenic-lightbox::backdrop { background: rgba(0, 0, 0, .85); }
+.scenic-lightbox img { max-width: 100%; max-height: calc(90vh - 3rem); margin: auto; object-fit: contain; }
+.scenic-lightbox p { margin: .5rem 0 0; text-align: center; }
+.scenic-lightbox-close { position: absolute; top: .25rem; right: .5rem; padding: 0 .5rem; border: 0; background: transparent; color: #fff; font-size: 2rem; cursor: pointer; }
+
 .headshot {
     width: 150px;
     height: 150px;
