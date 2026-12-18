@@ -24,10 +24,11 @@
   "links": {
     "title": "Links",
     "items": [
-      { "label": "CV (PDF)", "url": "Kevin_Loving_Resume.pdf" },
-      { "label": "GitHub", "url": "https://github.com/nonnamous" },
+      { "label": "CV (PDF)", "url": "documents/resume_cv/Kevin_Loving_CV.pdf" },
+      { "label": "GitHub", "url": "https://github.com/kev-lov" },
       { "label": "LinkedIn", "url": "https://linkedin.com/in/kevin-loving" },
-      { "label": "Bluesky", "url": "https://bsky.app/profile/nonnamous.bsky.social" }
+      { "label": "Bluesky", "url": "https://bsky.app/profile/nonnamous.bsky.social" },
+      { "label": "Looking for my GC page?", "url": "https://lovingrepair.com" }
     ]
   },
   "pages": {
