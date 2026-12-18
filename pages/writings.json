@@ -4,9 +4,37 @@
       "slug": "kantian-agents",
       "type": "Essay",
       "title": "Kant's Rational Ideal and the Ethics of Artificial Intelligence",
+      "year": "2025",
       "meta": "Course paper · University of Washington",
       "summary": "An essay on how Kantian accounts of rational agency can inform questions of autonomy, responsibility, and ethical design in artificial intelligence.",
-      "availability": "PDF not yet added"
+      "pdf_url": "../documents/writings/Kants_Rational_Ideal_and_the_Ethics_of_AI.pdf"
+    },
+    {
+      "slug": "food-safety-nlp-research",
+      "type": "Research Paper",
+      "title": "Food Safety NLP Research",
+      "year": "2025",
+      "meta": "Course paper · University of Washington",
+      "summary": "Research applying natural language processing to food safety data.",
+      "pdf_url": "../documents/writings/Food_Safety_NLP_Research.pdf"
+    },
+    {
+      "slug": "managers-vs-leaders-neurodiversity",
+      "type": "Essay",
+      "title": "Managers vs. Leaders: Is It Actually Neurodiversity?",
+      "year": "2025",
+      "meta": "Course paper · University of Washington",
+      "summary": "An examination of how neurodiversity may shape the distinction between management and leadership.",
+      "pdf_url": "../documents/writings/Managers_vs_Leaders_Is_It_Actually_Neurodiversity.pdf"
+    },
+    {
+      "slug": "takings-clause-opaque-gloss",
+      "type": "Essay",
+      "year": "2016",
+      "meta": "Course paper · Webster University",
+      "title": "The Takings Clause and the Opaque Gloss",
+      "summary": "A discussion of the Takings Clause and the interpretive uncertainty surrounding its meaning.",
+      "pdf_url": "../documents/writings/The_Takings_Clause_and_The_Opaque_Gloss.pdf"
     }
   ]
 }
