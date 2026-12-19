@@ -36,7 +36,7 @@
     "items": [
       { "label": "Writing samples", "url": "pages/writings.html" },
       { "label": "Research projects", "url": "pages/projects.html" },
-      { "label": "Scenic art & fabrication", "url": "pages/scenic-art.html" }
+      { "label": "Scenic art & fabrication", "url": "pages/scenic.html" }
     ]
   },
   "contact": {

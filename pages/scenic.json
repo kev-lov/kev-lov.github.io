@@ -105,7 +105,7 @@
       ]
     },
     {
-      "slug": "bbct-cb-scenic-art",
+      "slug": "bbct-cb-scenic",
       "company": "BBCT",
       "show title": "Charlie Brown",
       "contributions": "Carpentry, Paint, Electrical, Build",
@@ -167,7 +167,7 @@
       ]
     },
     {
-      "slug": "bbct-matilda-scenic-art",
+      "slug": "bbct-matilda-scenic",
       "company": "BBCT",
       "show title": "Matilda",
       "year": "2023",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "slug": "bbct-uncat-scenic-art",
+      "slug": "bbct-uncat-scenic",
       "company": "BBCT",
       "show title": "Uncategorized scenic work",
       "year": "unknown",
@@ -215,7 +215,7 @@
       ]
     },
     {
-      "slug": "intiman-show_name-scenic-art",
+      "slug": "intiman-show_name-scenic",
       "company": "Intiman",
       "show title": "Unidentified production",
       "year": "2023",
@@ -251,7 +251,7 @@
       ]
     },
     {
-      "slug": "pw-hd-scenic-art",
+      "slug": "pw-hd-scenic",
       "company": "PW",
       "show title": "HD",
       "year": "2024",
@@ -263,7 +263,7 @@
       ]
     },
     {
-      "slug": "spt-show_name-scenic-art",
+      "slug": "spt-show_name-scenic",
       "company": "SPT",
       "show title": "Unidentified production",
       "year": "2023",
@@ -290,7 +290,7 @@
       ]
     },
     {
-      "slug": "stc-living-scenic-art",
+      "slug": "stc-living-scenic",
       "company": "STC",
       "show title": "Living",
       "year": "2024",
@@ -302,7 +302,7 @@
       ]
     },
     {
-      "slug": "wet-goose-scenic-art",
+      "slug": "wet-goose-scenic",
       "company": "WET",
       "show title": "Goose",
       "year": "2026",
@@ -329,7 +329,7 @@
       ]
     },
     {
-      "slug": "wet-pe-scenic-art",
+      "slug": "wet-pe-scenic",
       "company": "WET",
       "show title": "PE",
       "year": "2024",
@@ -347,7 +347,7 @@
       ]
     },
     {
-      "slug": "wet-show_name-scenic-art",
+      "slug": "wet-show_name-scenic",
       "company": "WET",
       "show title": "Unidentified production",
       "year": "unknown",
