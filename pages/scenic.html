@@ -107,13 +107,10 @@
                             lightboxImage.src = photo.src;
                             lightboxImage.alt = photo.alt;
                             lightboxCaption.textContent = image.caption || '';
+                            lightboxCaption.hidden = !image.caption;
                             lightbox.showModal();
                         });
                         figure.appendChild(openPhoto);
-
-                        const caption = document.createElement('figcaption');
-                        caption.textContent = image.caption || '';
-                        figure.appendChild(caption);
                         gallery.appendChild(figure);
                     });
                     section.appendChild(gallery);

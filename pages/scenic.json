@@ -8,40 +8,42 @@
       "contributions": "Carpentry, Rigging, Build",
       "images": [
         {
-          "url": "../images/scenic_portfolio/AH/barge/1000008942%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/banner_rig1.jpeg",
+          "caption": "Installing banners on the barge"
         },
         {
-          "url": "../images/scenic_portfolio/AH/barge/7619850345613661972%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/banner_rig2.jpeg",
+          "caption": "Installing banners on the barge"
         },
         {
-          "url": "../images/scenic_portfolio/AH/barge/IMG_9644%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/barge1.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/barge/IMG_9650%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/barge2.jpeg",
+          "caption": "Did someone order a Coke?"
         },
         {
-          "url": "../images/scenic_portfolio/AH/barge/IMG_9651%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/barge3.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/barge/IMG_9659%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/barge4.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/barge/IMG_9661%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/barge5.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/barge/IMG_9670%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/barge6.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/barge/IMG_9672%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/barge7_seattle.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/barge/IMG_9674%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/ferry_office.jpeg",
+          "caption": "Another day at the (ferry) office. See https://wsdot.wa.gov/about/news/2025/washington-state-ferries-sells-elwha"
         },
         {
-          "url": "../images/scenic_portfolio/AH/barge/IMG_9710%20Medium.jpeg"
-        },
-        {
-          "url": "../images/scenic_portfolio/AH/barge/IMG_9711%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/barge/ferry_warehouse.jpeg",
+          "caption": "Putting the ship in shipment."
         }
       ]
     },
@@ -53,46 +55,37 @@
       "contributions": "Carpentry, Paint, Electrical",
       "images": [
         {
-          "url": "../images/scenic_portfolio/AH/gorge/1000008758%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/cont_ext1.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/gorge/1000008759%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/cont_ext2.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/gorge/1000008790%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/cont_ext3.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/gorge/1000008793%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/cont_int1.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/gorge/1000008794%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/cont_int2.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/gorge/1000008795%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/cont_int3.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/gorge/1000008796%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/cont_int4.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/gorge/5323479234701835620%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/cont_int5.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/gorge/544975719463335940%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/cont_int6.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/gorge/7628640290821794902%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/cont_int7.jpeg"
         },
         {
-          "url": "../images/scenic_portfolio/AH/gorge/IMG_9568%20Medium.jpeg"
-        },
-        {
-          "url": "../images/scenic_portfolio/AH/gorge/IMG_9574%20Medium.jpeg"
-        },
-        {
-          "url": "../images/scenic_portfolio/AH/gorge/IMG_9575%20Medium.jpeg"
-        },
-        {
-          "url": "../images/scenic_portfolio/AH/gorge/IMG_9590%20Medium.jpeg"
+          "url": "../images/scenic_portfolio/AH/gorge/gorge_stage.jpeg"
         }
       ]
     },
